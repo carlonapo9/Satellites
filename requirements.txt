@@ -1,0 +1,7 @@
+numpy
+plotly
+dash
+requests
+sgp4
+pandas
+gunicorn
